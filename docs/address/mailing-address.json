@@ -1,0 +1,5072 @@
+{
+    "sources": [
+        {
+            "name": "Google address data (libaddressinput)",
+            "url": "https://chromium-i18n.appspot.com/ssl-address",
+            "provides": "format, required, uppercase, fieldNames, postalCode.pattern, postalCode.examples"
+        },
+        {
+            "name": "GeoNames country info",
+            "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+            "license": "CC BY 4.0",
+            "provides": "postalCode.scheme"
+        }
+    ],
+    "entries": [
+        {
+            "country": "AD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "parish",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "AD###",
+                "pattern": "^(?:AD[1-7]0\\d)$",
+                "examples": [
+                    "AD100",
+                    "AD501",
+                    "AD700"
+                ]
+            }
+        },
+        {
+            "country": "AE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "##### #####"
+            }
+        },
+        {
+            "country": "AF",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1001",
+                    "2601",
+                    "3801"
+                ]
+            }
+        },
+        {
+            "country": "AG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "AI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "AI-####",
+                "pattern": "^(?:2640)$",
+                "examples": [
+                    "2640"
+                ]
+            }
+        },
+        {
+            "country": "AL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1001",
+                    "1017",
+                    "3501"
+                ]
+            }
+        },
+        {
+            "country": "AM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:(37)?\\d{4})$",
+                "examples": [
+                    "375010",
+                    "0002",
+                    "0010"
+                ]
+            }
+        },
+        {
+            "country": "AO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "AQ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "AR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@####@@@",
+                "pattern": "^(?:([A-HJ-NP-Z])?\\d{4}([A-Z]{3})?)$",
+                "examples": [
+                    "C1070AAM",
+                    "C1000WAM",
+                    "B1000TBU",
+                    "X5187XAB"
+                ]
+            }
+        },
+        {
+            "country": "AS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####-####",
+                "pattern": "^(?:96799)$",
+                "examples": [
+                    "96799"
+                ]
+            }
+        },
+        {
+            "country": "AT",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1010",
+                    "3741"
+                ]
+            }
+        },
+        {
+            "country": "AU",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "2060",
+                    "3171",
+                    "6430",
+                    "4000",
+                    "4006",
+                    "3001"
+                ]
+            }
+        },
+        {
+            "country": "AW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "AX",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nAX-{Postal Code} {Locality}\nÅLAND",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:22\\d{3})$",
+                "examples": [
+                    "22150",
+                    "22550",
+                    "22240",
+                    "22710",
+                    "22270",
+                    "22730",
+                    "22430"
+                ]
+            }
+        },
+        {
+            "country": "AZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nAZ {Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "AZ ####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "BA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "71000"
+                ]
+            }
+        },
+        {
+            "country": "BB",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "BB#####",
+                "pattern": "^(?:(BB\\d{5})?)$",
+                "examples": [
+                    "BB23026",
+                    "BB22025"
+                ]
+            }
+        },
+        {
+            "country": "BD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} - {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1340",
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "BE",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "4000",
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "BF",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "BG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1000",
+                    "1700"
+                ]
+            }
+        },
+        {
+            "country": "BH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####|###",
+                "pattern": "^(?:((\\d|1[0-2])\\d{2})?)$",
+                "examples": [
+                    "317"
+                ]
+            }
+        },
+        {
+            "country": "BI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "BJ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "BL",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78][01]\\d{2})$",
+                "examples": [
+                    "97100"
+                ]
+            }
+        },
+        {
+            "country": "BM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@@ ##",
+                "pattern": "^(?:[A-Z]{2}[ ]?[A-Z0-9]{2})$",
+                "examples": [
+                    "FL 07",
+                    "HM GX",
+                    "HM 12"
+                ]
+            }
+        },
+        {
+            "country": "BN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@@####",
+                "pattern": "^(?:[A-Z]{2}[ ]?\\d{4})$",
+                "examples": [
+                    "BT2328",
+                    "KA1131",
+                    "BA1511"
+                ]
+            }
+        },
+        {
+            "country": "BO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "BQ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "BR",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality}-{Subdivision}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Subdivision",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####-###",
+                "pattern": "^(?:\\d{5}[\\-]?\\d{3})$",
+                "examples": [
+                    "40301-110",
+                    "70002-900"
+                ]
+            }
+        },
+        {
+            "country": "BS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            }
+        },
+        {
+            "country": "BT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11001",
+                    "31101",
+                    "35003"
+                ]
+            }
+        },
+        {
+            "country": "BV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "BW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "BY",
+            "format": "{Subdivision}\n{Postal Code} {Locality} {Sorting Code}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "223016",
+                    "225860",
+                    "220050"
+                ]
+            }
+        },
+        {
+            "country": "BZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@#@ #@#",
+                "pattern": "^(?:[ABCEGHJKLMNPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z][ ]?\\d[ABCEGHJ-NPRSTV-Z]\\d)$",
+                "examples": [
+                    "H3Z 2Y7",
+                    "V8X 3X4",
+                    "T0L 1K0",
+                    "T0H 1A0",
+                    "K1A 0B1"
+                ]
+            }
+        },
+        {
+            "country": "CC",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:6799)$"
+            }
+        },
+        {
+            "country": "CD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#######"
+            }
+        },
+        {
+            "country": "CF",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CH",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nCH-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "2544",
+                    "1211",
+                    "1556",
+                    "3030"
+                ]
+            }
+        },
+        {
+            "country": "CI",
+            "format": "{Name}\n{Organization}\n{Sorting Code} {Address Lines} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "pattern": "^(?:\\d{4})$"
+            }
+        },
+        {
+            "country": "CL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#######",
+                "pattern": "^(?:\\d{7})$",
+                "examples": [
+                    "8340457",
+                    "8720019",
+                    "1230000",
+                    "8329100"
+                ]
+            }
+        },
+        {
+            "country": "CM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CN",
+            "format": "{Postal Code}\n{Subdivision}{Locality}{Dependent Locality}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Dependent Locality": "district",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "266033",
+                    "317204",
+                    "100096",
+                    "100808"
+                ]
+            }
+        },
+        {
+            "country": "CO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "111221",
+                    "130001",
+                    "760011"
+                ]
+            }
+        },
+        {
+            "country": "CR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{4,5}|\\d{3}-\\d{4})$",
+                "examples": [
+                    "1000",
+                    "2010",
+                    "1001"
+                ]
+            }
+        },
+        {
+            "country": "CU",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "CP #####"
+            }
+        },
+        {
+            "country": "CV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "island",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "7600"
+                ]
+            }
+        },
+        {
+            "country": "CW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "CX",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:6798)$"
+            }
+        },
+        {
+            "country": "CY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "2008",
+                    "3304",
+                    "1900"
+                ]
+            }
+        },
+        {
+            "country": "CZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "### ##",
+                "pattern": "^(?:\\d{3}[ ]?\\d{2})$",
+                "examples": [
+                    "100 00",
+                    "251 66",
+                    "530 87",
+                    "110 00",
+                    "225 99"
+                ]
+            }
+        },
+        {
+            "country": "DE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "26133",
+                    "53225"
+                ]
+            }
+        },
+        {
+            "country": "DJ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "DK",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "8660",
+                    "1566"
+                ]
+            }
+        },
+        {
+            "country": "DM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "DO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11903",
+                    "10101"
+                ]
+            }
+        },
+        {
+            "country": "DZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "40304",
+                    "16027"
+                ]
+            }
+        },
+        {
+            "country": "EC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:([A-Z]\\d{4}[A-Z]|(?:[A-Z]{2})?\\d{6})?)$",
+                "examples": [
+                    "EC090112",
+                    "090105",
+                    "H0103C",
+                    "P0133B",
+                    "P0133A",
+                    "P0133V"
+                ]
+            }
+        },
+        {
+            "country": "EE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "69501",
+                    "11212"
+                ]
+            }
+        },
+        {
+            "country": "EG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "12411",
+                    "11599"
+                ]
+            }
+        },
+        {
+            "country": "EH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "70000",
+                    "72000"
+                ]
+            }
+        },
+        {
+            "country": "ER",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "ES",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "28039",
+                    "28300",
+                    "28070"
+                ]
+            }
+        },
+        {
+            "country": "ET",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "FI",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nFI-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "00550",
+                    "00011"
+                ]
+            }
+        },
+        {
+            "country": "FJ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "FK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "FIQQ 1ZZ",
+                "pattern": "^(?:FIQQ 1ZZ)$",
+                "examples": [
+                    "FIQQ 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "FM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:(9694[1-4])([ \\-]\\d{4})?)$",
+                "examples": [
+                    "96941",
+                    "96944"
+                ]
+            }
+        },
+        {
+            "country": "FO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nFO{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "100"
+                ]
+            }
+        },
+        {
+            "country": "FR",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{2}[ ]?\\d{3})$",
+                "examples": [
+                    "33380",
+                    "34092",
+                    "33506"
+                ]
+            }
+        },
+        {
+            "country": "GA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "##"
+            }
+        },
+        {
+            "country": "GB",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "county",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+                "pattern": "^(?:GIR[ ]?0AA|((AB|AL|B|BA|BB|BD|BH|BL|BN|BR|BS|BT|BX|CA|CB|CF|CH|CM|CO|CR|CT|CV|CW|DA|DD|DE|DG|DH|DL|DN|DT|DY|E|EC|EH|EN|EX|FK|FY|G|GL|GY|GU|HA|HD|HG|HP|HR|HS|HU|HX|IG|IM|IP|IV|JE|KA|KT|KW|KY|L|LA|LD|LE|LL|LN|LS|LU|M|ME|MK|ML|N|NE|NG|NN|NP|NR|NW|OL|OX|PA|PE|PH|PL|PO|PR|RG|RH|RM|S|SA|SE|SG|SK|SL|SM|SN|SO|SP|SR|SS|ST|SW|SY|TA|TD|TF|TN|TQ|TR|TS|TW|UB|W|WA|WC|WD|WF|WN|WR|WS|WV|YO|ZE)(\\d[\\dA-Z]?[ ]?\\d[ABD-HJLN-UW-Z]{2}))|BFPO[ ]?\\d{1,4})$",
+                "examples": [
+                    "EC1Y 8SY",
+                    "GIR 0AA",
+                    "M2 5BQ",
+                    "M34 4AB",
+                    "CR0 2YR",
+                    "DN16 9AA",
+                    "W1A 4ZZ",
+                    "EC1A 1HQ",
+                    "OX14 4PG",
+                    "BS18 8HF",
+                    "NR25 7HG",
+                    "BH23 6AA",
+                    "B6 5BA",
+                    "RH6 0HP",
+                    "SO23 9AP",
+                    "PO1 3AX",
+                    "BFPO 61"
+                ]
+            }
+        },
+        {
+            "country": "GD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "GE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "0101"
+                ]
+            }
+        },
+        {
+            "country": "GF",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78]3\\d{2})$",
+                "examples": [
+                    "97300"
+                ]
+            }
+        },
+        {
+            "country": "GG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\nGUERNSEY\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+                "pattern": "^(?:GY\\d[\\dA-Z]?[ ]?\\d[ABD-HJLN-UW-Z]{2})$",
+                "examples": [
+                    "GY1 1AA",
+                    "GY2 2BT"
+                ]
+            }
+        },
+        {
+            "country": "GH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "@@-###-####|@@-###"
+            }
+        },
+        {
+            "country": "GI",
+            "format": "{Name}\n{Organization}\n{Address Lines}",
+            "required": [
+                "Address Lines"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "GX11 1AA",
+                "pattern": "^(?:GX11 1AA)$",
+                "examples": [
+                    "GX11 1AA"
+                ]
+            }
+        },
+        {
+            "country": "GL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:39\\d{2})$",
+                "examples": [
+                    "3900",
+                    "3950",
+                    "3911"
+                ]
+            }
+        },
+        {
+            "country": "GM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "GN",
+            "format": "{Name}\n{Organization}\n{Postal Code} {Address Lines} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "001",
+                    "200",
+                    "100"
+                ]
+            }
+        },
+        {
+            "country": "GP",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78][01]\\d{2})$",
+                "examples": [
+                    "97100"
+                ]
+            }
+        },
+        {
+            "country": "GQ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "GR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "### ##",
+                "pattern": "^(?:\\d{3} ?\\d{2})$",
+                "examples": [
+                    "151 24",
+                    "151 10",
+                    "101 88"
+                ]
+            }
+        },
+        {
+            "country": "GS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "SIQQ 1ZZ",
+                "pattern": "^(?:SIQQ 1ZZ)$",
+                "examples": [
+                    "SIQQ 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "GT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}- {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "09001",
+                    "01501"
+                ]
+            }
+        },
+        {
+            "country": "GU",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "969##",
+                "pattern": "^(?:969([12]\\d|3[12])([ \\-]\\d{4})?)$",
+                "examples": [
+                    "96910",
+                    "96931"
+                ]
+            }
+        },
+        {
+            "country": "GW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1000",
+                    "1011"
+                ]
+            }
+        },
+        {
+            "country": "GY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#######"
+            }
+        },
+        {
+            "country": "HK",
+            "format": "{Subdivision}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "area"
+            },
+            "postalCode": {
+                "scheme": "######"
+            }
+        },
+        {
+            "country": "HM",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$"
+            }
+        },
+        {
+            "country": "HN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Subdivision}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:(?:\\d{5})?)$"
+            }
+        },
+        {
+            "country": "HR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nHR-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "10000",
+                    "21001",
+                    "10002"
+                ]
+            }
+        },
+        {
+            "country": "HT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nHT{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "HT####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "6120",
+                    "5310",
+                    "6110",
+                    "8510"
+                ]
+            }
+        },
+        {
+            "country": "HU",
+            "format": "{Name}\n{Organization}\n{Locality}\n{Address Lines}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1037",
+                    "2380",
+                    "1540"
+                ]
+            }
+        },
+        {
+            "country": "ID",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "district",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "40115"
+                ]
+            }
+        },
+        {
+            "country": "IE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "county"
+            },
+            "postalCode": {
+                "scheme": "@@@ @@@@"
+            }
+        },
+        {
+            "country": "IL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#######",
+                "pattern": "^(?:\\d{5}(?:\\d{2})?)$",
+                "examples": [
+                    "9614303"
+                ]
+            }
+        },
+        {
+            "country": "IM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+                "pattern": "^(?:IM\\d[\\dA-Z]?[ ]?\\d[ABD-HJLN-UW-Z]{2})$",
+                "examples": [
+                    "IM2 1AA",
+                    "IM99 1PS"
+                ]
+            }
+        },
+        {
+            "country": "IN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "110034",
+                    "110001"
+                ]
+            }
+        },
+        {
+            "country": "IO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "BBND 1ZZ",
+                "pattern": "^(?:BBND 1ZZ)$",
+                "examples": [
+                    "BBND 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "IQ",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality}, {Subdivision}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$"
+            }
+        },
+        {
+            "country": "IR",
+            "format": "{Organization}\n{Name}\n{Subdivision}\n{Locality}, {Dependent Locality}\n{Address Lines}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Dependent Locality": "neighborhood",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "##########",
+                "pattern": "^(?:\\d{5}-?\\d{5})$",
+                "examples": [
+                    "11936-12345"
+                ]
+            }
+        },
+        {
+            "country": "IS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "320",
+                    "121",
+                    "220",
+                    "110"
+                ]
+            }
+        },
+        {
+            "country": "IT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "00144",
+                    "47037",
+                    "39049"
+                ]
+            }
+        },
+        {
+            "country": "JE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\nJERSEY\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+                "pattern": "^(?:JE\\d[\\dA-Z]?[ ]?\\d[ABD-HJLN-UW-Z]{2})$",
+                "examples": [
+                    "JE1 1AA",
+                    "JE2 2BT"
+                ]
+            }
+        },
+        {
+            "country": "JM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "parish"
+            }
+        },
+        {
+            "country": "JO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11937",
+                    "11190"
+                ]
+            }
+        },
+        {
+            "country": "JP",
+            "format": "〒{Postal Code}\n{Subdivision}{Locality}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "prefecture",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###-####",
+                "pattern": "^(?:\\d{3}-?\\d{4})$",
+                "examples": [
+                    "154-0023",
+                    "350-1106",
+                    "951-8073",
+                    "112-0001",
+                    "208-0032",
+                    "231-0012"
+                ]
+            }
+        },
+        {
+            "country": "KE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "20100",
+                    "00100"
+                ]
+            }
+        },
+        {
+            "country": "KG",
+            "format": "{Postal Code} {Locality} {Sorting Code}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "720001"
+                ]
+            }
+        },
+        {
+            "country": "KH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "12203",
+                    "14206",
+                    "12000"
+                ]
+            }
+        },
+        {
+            "country": "KI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Subdivision}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            },
+            "postalCode": {
+                "scheme": "@@####"
+            }
+        },
+        {
+            "country": "KM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "KN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            },
+            "postalCode": {
+                "scheme": "KN####"
+            }
+        },
+        {
+            "country": "KP",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "###-###"
+            }
+        },
+        {
+            "country": "KR",
+            "format": "{Subdivision} {Locality}{Dependent Locality}\n{Address Lines}\n{Organization}\n{Name}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "do/si",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{3}[\\-]\\d{3})$",
+                "examples": [
+                    "110-110",
+                    "699-800"
+                ]
+            }
+        },
+        {
+            "country": "KW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "54541",
+                    "54551",
+                    "54404",
+                    "13009"
+                ]
+            }
+        },
+        {
+            "country": "KY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            },
+            "postalCode": {
+                "scheme": "KY#-####",
+                "pattern": "^(?:KY\\d-\\d{4})$",
+                "examples": [
+                    "KY1-1100",
+                    "KY1-1702",
+                    "KY2-2101"
+                ]
+            }
+        },
+        {
+            "country": "KZ",
+            "format": "{Postal Code}\n{Subdivision}\n{Locality}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "040900",
+                    "050012"
+                ]
+            }
+        },
+        {
+            "country": "LA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "01160",
+                    "01000"
+                ]
+            }
+        },
+        {
+            "country": "LB",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#### ####|####",
+                "pattern": "^(?:(\\d{4}([ ]?\\d{4})?)?)$",
+                "examples": [
+                    "2038 3054",
+                    "1107 2810",
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "LC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "LC###-###"
+            }
+        },
+        {
+            "country": "LI",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nFL-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "94##",
+                "pattern": "^(?:(948[5-9])|(949[0-7]))$",
+                "examples": [
+                    "9496",
+                    "9491",
+                    "9490",
+                    "9485"
+                ]
+            }
+        },
+        {
+            "country": "LK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "20000",
+                    "00100"
+                ]
+            }
+        },
+        {
+            "country": "LR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "LS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "100"
+                ]
+            }
+        },
+        {
+            "country": "LT",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nLT-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "LT-#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "04340",
+                    "03500"
+                ]
+            }
+        },
+        {
+            "country": "LU",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nL-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "L-####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "4750",
+                    "2998"
+                ]
+            }
+        },
+        {
+            "country": "LV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "LV-####",
+                "pattern": "^(?:LV-\\d{4})$",
+                "examples": [
+                    "LV-1073",
+                    "LV-1000"
+                ]
+            }
+        },
+        {
+            "country": "LY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "MA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "53000",
+                    "10000",
+                    "20050",
+                    "16052"
+                ]
+            }
+        },
+        {
+            "country": "MC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nMC-{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:980\\d{2})$",
+                "examples": [
+                    "98000",
+                    "98020",
+                    "98011",
+                    "98001"
+                ]
+            }
+        },
+        {
+            "country": "MD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nMD-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "MD-####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "2012",
+                    "2019"
+                ]
+            }
+        },
+        {
+            "country": "ME",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:8\\d{4})$",
+                "examples": [
+                    "81257",
+                    "81258",
+                    "81217",
+                    "84314",
+                    "85366"
+                ]
+            }
+        },
+        {
+            "country": "MF",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78][01]\\d{2})$",
+                "examples": [
+                    "97100"
+                ]
+            }
+        },
+        {
+            "country": "MG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "501",
+                    "101"
+                ]
+            }
+        },
+        {
+            "country": "MH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####-####",
+                "pattern": "^(?:969[67]\\d([ \\-]\\d{4})?)$",
+                "examples": [
+                    "96960",
+                    "96970"
+                ]
+            }
+        },
+        {
+            "country": "MK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1314",
+                    "1321",
+                    "1443",
+                    "1062"
+                ]
+            }
+        },
+        {
+            "country": "ML",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "MM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11181"
+                ]
+            }
+        },
+        {
+            "country": "MN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Subdivision} {Locality}-{Sorting Code}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "65030",
+                    "65270"
+                ]
+            }
+        },
+        {
+            "country": "MO",
+            "format": "{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "######"
+            }
+        },
+        {
+            "country": "MP",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9695[012]([ \\-]\\d{4})?)$",
+                "examples": [
+                    "96950",
+                    "96951",
+                    "96952"
+                ]
+            }
+        },
+        {
+            "country": "MQ",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78]2\\d{2})$",
+                "examples": [
+                    "97220"
+                ]
+            }
+        },
+        {
+            "country": "MR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "MS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "MSR####"
+            }
+        },
+        {
+            "country": "MT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@@@ ####",
+                "pattern": "^(?:[A-Z]{3}[ ]?\\d{2,4})$",
+                "examples": [
+                    "NXR 01",
+                    "ZTN 05",
+                    "GPO 01",
+                    "BZN 1130",
+                    "SPB 6031",
+                    "VCT 1753"
+                ]
+            }
+        },
+        {
+            "country": "MU",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:(\\d{3}[A-Z]{2}\\d{3})?)$",
+                "examples": [
+                    "742CU001"
+                ]
+            }
+        },
+        {
+            "country": "MV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "20026"
+                ]
+            }
+        },
+        {
+            "country": "MW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "######"
+            }
+        },
+        {
+            "country": "MX",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Dependent Locality}\n{Postal Code} {Locality}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "02860",
+                    "77520",
+                    "06082"
+                ]
+            }
+        },
+        {
+            "country": "MY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Dependent Locality}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Dependent Locality": "village/township",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "43000",
+                    "50754",
+                    "88990",
+                    "50670"
+                ]
+            }
+        },
+        {
+            "country": "MZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1102",
+                    "1119",
+                    "3212"
+                ]
+            }
+        },
+        {
+            "country": "NA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "NC",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:988\\d{2})$",
+                "examples": [
+                    "98814",
+                    "98800",
+                    "98810"
+                ]
+            }
+        },
+        {
+            "country": "NE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "8001"
+                ]
+            }
+        },
+        {
+            "country": "NF",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:2899)$"
+            }
+        },
+        {
+            "country": "NG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:(\\d{6})?)$",
+                "examples": [
+                    "930283",
+                    "300001",
+                    "931104"
+                ]
+            }
+        },
+        {
+            "country": "NI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}\n{Locality}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "department",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "52000"
+                ]
+            }
+        },
+        {
+            "country": "NL",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#### @@",
+                "pattern": "^(?:\\d{4}[ ]?[A-Z]{2})$",
+                "examples": [
+                    "1234 AB",
+                    "2490 AA"
+                ]
+            }
+        },
+        {
+            "country": "NO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "0025",
+                    "0107",
+                    "6631"
+                ]
+            }
+        },
+        {
+            "country": "NP",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "44601"
+                ]
+            }
+        },
+        {
+            "country": "NR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "district"
+            },
+            "postalCode": {
+                "scheme": "NRU68"
+            }
+        },
+        {
+            "country": "NU",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "####"
+            }
+        },
+        {
+            "country": "NZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "6001",
+                    "6015",
+                    "6332",
+                    "8252",
+                    "1030"
+                ]
+            }
+        },
+        {
+            "country": "OM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:(PC )?\\d{3})$",
+                "examples": [
+                    "133",
+                    "112",
+                    "111"
+                ]
+            }
+        },
+        {
+            "country": "PA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province"
+            },
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "PE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:(?:LIMA \\d|CALLAO 0?)\\d|[0-2]\\d{4})$",
+                "examples": [
+                    "LIMA 23",
+                    "LIMA 42",
+                    "CALLAO 2",
+                    "02001"
+                ]
+            }
+        },
+        {
+            "country": "PF",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "island",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:987\\d{2})$"
+            }
+        },
+        {
+            "country": "PG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "###",
+                "pattern": "^(?:\\d{3})$",
+                "examples": [
+                    "111"
+                ]
+            }
+        },
+        {
+            "country": "PH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1008",
+                    "1050",
+                    "1135",
+                    "1207",
+                    "2000",
+                    "1000"
+                ]
+            }
+        },
+        {
+            "country": "PK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}-{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "44000"
+                ]
+            }
+        },
+        {
+            "country": "PL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "##-###",
+                "pattern": "^(?:\\d{2}-\\d{3})$",
+                "examples": [
+                    "00-950",
+                    "05-470",
+                    "48-300",
+                    "32-015",
+                    "00-940"
+                ]
+            }
+        },
+        {
+            "country": "PM",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78]5\\d{2})$",
+                "examples": [
+                    "97500"
+                ]
+            }
+        },
+        {
+            "country": "PN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "PCRN 1ZZ",
+                "pattern": "^(?:PCRN 1ZZ)$",
+                "examples": [
+                    "PCRN 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "PR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} PR {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization"
+            ],
+            "fieldNames": {
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####-####",
+                "pattern": "^(?:00[679]\\d{2}([ \\-]\\d{4})?)$",
+                "examples": [
+                    "00930"
+                ]
+            }
+        },
+        {
+            "country": "PS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "P#######|P###"
+            }
+        },
+        {
+            "country": "PT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####-###",
+                "pattern": "^(?:\\d{4}-\\d{3})$",
+                "examples": [
+                    "2725-079",
+                    "1250-096",
+                    "1201-950",
+                    "2860-571",
+                    "1208-148"
+                ]
+            }
+        },
+        {
+            "country": "PW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "96940",
+                "pattern": "^(?:969(39|40))$",
+                "examples": [
+                    "96940"
+                ]
+            }
+        },
+        {
+            "country": "PY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1536",
+                    "1538",
+                    "1209"
+                ]
+            }
+        },
+        {
+            "country": "QA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "RE",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:9[78]4\\d{2})$",
+                "examples": [
+                    "97400"
+                ]
+            }
+        },
+        {
+            "country": "RO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "060274",
+                    "061357",
+                    "200716"
+                ]
+            }
+        },
+        {
+            "country": "RS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5,6})$",
+                "examples": [
+                    "106314"
+                ]
+            }
+        },
+        {
+            "country": "RU",
+            "format": "{Postal Code} {Locality}  \n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "125075",
+                    "247112",
+                    "103375"
+                ]
+            }
+        },
+        {
+            "country": "RW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality"
+            ]
+        },
+        {
+            "country": "SA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11564",
+                    "11187",
+                    "11142"
+                ]
+            }
+        },
+        {
+            "country": "SB",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "SC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            }
+        },
+        {
+            "country": "SD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "SE",
+            "format": "{Organization}\n{Name}\n{Address Lines}\nSE-{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "### ##",
+                "pattern": "^(?:\\d{3}[ ]?\\d{2})$",
+                "examples": [
+                    "11455",
+                    "12345",
+                    "10500"
+                ]
+            }
+        },
+        {
+            "country": "SG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nSINGAPORE {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "546080",
+                    "308125",
+                    "408600"
+                ]
+            }
+        },
+        {
+            "country": "SH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "STHL 1ZZ",
+                "pattern": "^(?:(ASCN|STHL) 1ZZ)$",
+                "examples": [
+                    "STHL 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "SI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\nSI- {Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "4000",
+                    "1001",
+                    "2500"
+                ]
+            }
+        },
+        {
+            "country": "SJ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "9170"
+                ]
+            }
+        },
+        {
+            "country": "SK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "### ##",
+                "pattern": "^(?:\\d{3}[ ]?\\d{2})$",
+                "examples": [
+                    "010 01",
+                    "023 14",
+                    "972 48",
+                    "921 01",
+                    "975 99"
+                ]
+            }
+        },
+        {
+            "country": "SL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "SM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "4789#",
+                "pattern": "^(?:4789\\d)$",
+                "examples": [
+                    "47890",
+                    "47891",
+                    "47895",
+                    "47899"
+                ]
+            }
+        },
+        {
+            "country": "SN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "12500",
+                    "46024",
+                    "16556",
+                    "10000"
+                ]
+            }
+        },
+        {
+            "country": "SO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}, {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@@  #####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "09010",
+                    "11010"
+                ]
+            }
+        },
+        {
+            "country": "SR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Sorting Code}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province"
+            }
+        },
+        {
+            "country": "SS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "ST",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "SV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code}-{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "CP ####",
+                "pattern": "^(?:CP [1-3][1-7][0-2]\\d)$",
+                "examples": [
+                    "CP 1101"
+                ]
+            }
+        },
+        {
+            "country": "SX",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "SY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "SZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "@###",
+                "pattern": "^(?:[HLMS]\\d{3})$",
+                "examples": [
+                    "H100"
+                ]
+            }
+        },
+        {
+            "country": "TC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Postal Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "TKCA 1ZZ",
+                "pattern": "^(?:TKCA 1ZZ)$",
+                "examples": [
+                    "TKCA 1ZZ"
+                ]
+            }
+        },
+        {
+            "country": "TD",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "TF",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "TG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "TH",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Dependent Locality} {Locality}\n{Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "10150",
+                    "10210"
+                ]
+            }
+        },
+        {
+            "country": "TJ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "735450",
+                    "734025"
+                ]
+            }
+        },
+        {
+            "country": "TK",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "TL",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "TL#####"
+            }
+        },
+        {
+            "country": "TM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "744000"
+                ]
+            }
+        },
+        {
+            "country": "TN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1002",
+                    "8129",
+                    "3100",
+                    "1030"
+                ]
+            }
+        },
+        {
+            "country": "TO",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "TR",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "01960",
+                    "06101"
+                ]
+            }
+        },
+        {
+            "country": "TT",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "######"
+            }
+        },
+        {
+            "country": "TV",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Sorting Code}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "island"
+            }
+        },
+        {
+            "country": "TW",
+            "format": "{Postal Code}\n{Subdivision}{Locality}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "county",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{3}(\\d{2})?)$",
+                "examples": [
+                    "104",
+                    "106",
+                    "10603",
+                    "40867"
+                ]
+            }
+        },
+        {
+            "country": "TZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "6090"
+                ]
+            }
+        },
+        {
+            "country": "UA",
+            "format": "{Postal Code} {Locality}\n{Address Lines}\n{Organization}\n{Name}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "15432",
+                    "01055",
+                    "01001"
+                ]
+            }
+        },
+        {
+            "country": "UG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "#####"
+            }
+        },
+        {
+            "country": "UM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "examples": [
+                    "96898"
+                ]
+            }
+        },
+        {
+            "country": "US",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####-####",
+                "pattern": "^(?:\\d{5}([ \\-]\\d{4})?)$",
+                "examples": [
+                    "95014",
+                    "22162-1010"
+                ]
+            }
+        },
+        {
+            "country": "UY",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality} {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "11600"
+                ]
+            }
+        },
+        {
+            "country": "UZ",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "702100",
+                    "700000"
+                ]
+            }
+        },
+        {
+            "country": "VA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:00120)$",
+                "examples": [
+                    "00120"
+                ]
+            }
+        },
+        {
+            "country": "VC",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "VC####",
+                "pattern": "^(?:VC\\d{4})$",
+                "examples": [
+                    "VC0100",
+                    "VC0110",
+                    "VC0400"
+                ]
+            }
+        },
+        {
+            "country": "VE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Postal Code}, {Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision"
+            ],
+            "uppercase": [
+                "Locality",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "province",
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "1010",
+                    "3001",
+                    "8011",
+                    "1020"
+                ]
+            }
+        },
+        {
+            "country": "VG",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "VG####",
+                "pattern": "^(?:VG\\d{4})$",
+                "examples": [
+                    "VG1110",
+                    "VG1150",
+                    "VG1160"
+                ]
+            }
+        },
+        {
+            "country": "VI",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality} {Subdivision} {Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Subdivision",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Name",
+                "Organization",
+                "Subdivision"
+            ],
+            "fieldNames": {
+                "Subdivision": "state",
+                "Postal Code": "ZIP code"
+            },
+            "postalCode": {
+                "scheme": "#####-####",
+                "pattern": "^(?:008(([0-4]\\d)|(5[01]))([ \\-]\\d{4})?)$",
+                "examples": [
+                    "00802-1222",
+                    "00850-9802"
+                ]
+            }
+        },
+        {
+            "country": "VN",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Subdivision}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Subdivision": "province"
+            },
+            "postalCode": {
+                "scheme": "######",
+                "pattern": "^(?:\\d{6})$",
+                "examples": [
+                    "119415",
+                    "136065",
+                    "720344"
+                ]
+            }
+        },
+        {
+            "country": "VU",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "WF",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:986\\d{2})$",
+                "examples": [
+                    "98600"
+                ]
+            }
+        },
+        {
+            "country": "WS",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "postalCode": {
+                "scheme": "AS 96799"
+            }
+        },
+        {
+            "country": "YE",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        },
+        {
+            "country": "YT",
+            "format": "{Organization}\n{Name}\n{Address Lines}\n{Postal Code} {Locality} {Sorting Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Address Lines",
+                "Locality",
+                "Sorting Code"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:976\\d{2})$",
+                "examples": [
+                    "97600"
+                ]
+            }
+        },
+        {
+            "country": "ZA",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}\n{Postal Code}",
+            "required": [
+                "Address Lines",
+                "Locality",
+                "Postal Code"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "####",
+                "pattern": "^(?:\\d{4})$",
+                "examples": [
+                    "0083",
+                    "1451",
+                    "0001"
+                ]
+            }
+        },
+        {
+            "country": "ZM",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Postal Code} {Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ],
+            "fieldNames": {
+                "Postal Code": "postal code"
+            },
+            "postalCode": {
+                "scheme": "#####",
+                "pattern": "^(?:\\d{5})$",
+                "examples": [
+                    "50100",
+                    "50101"
+                ]
+            }
+        },
+        {
+            "country": "ZW",
+            "format": "{Name}\n{Organization}\n{Address Lines}\n{Locality}",
+            "required": [
+                "Address Lines",
+                "Locality"
+            ],
+            "uppercase": [
+                "Locality"
+            ]
+        }
+    ]
+}
