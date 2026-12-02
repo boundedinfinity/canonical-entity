@@ -28,11 +28,10 @@ A user-defined, named group of [Labels](label.md), used to organize related labe
 
 ### Description
 
-- **Type:** string
+- **Type:** [Description](/docs/util/description.md)
 - **Required:** no
 - **Description:** The description of the label group.
-- **Validation:**
-    - length >= 1 and <= 250
+- **Validation:** none
 
 ### Labels
 

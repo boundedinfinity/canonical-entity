@@ -20,6 +20,10 @@ _Avoid_: nation, country code, ISO country
 A principal subdivision of a Country, such as a state, province or region, as a concept on its own, separate from any one coding standard. It has a name, any other names it's known by, what its kind of subdivision is called, the Country it belongs to, and the entries that coding standards such as ISO 3166-2 give it.
 _Avoid_: subdivision, region, state, province, ISO subdivision
 
+**Description**:
+A short piece of plain text that says what something is or what it's for, written for people to read.
+_Avoid_: summary, notes, comment, details
+
 **Email Address**:
 An email address, such as name@example.com, with an optional display name and labels.
 _Avoid_: email, e-mail, mail address
