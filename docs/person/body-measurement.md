@@ -1,8 +1,24 @@
 # Body Measurement
 
-A person's body measurements for fitting clothing, such as waist girth and inside leg length, each a [Length](/docs/measurement/length/length.md) defined by [ISO 8559-1](/docs/specifications/iso/iso-8559-1.md).
+A person's body measurements, such as height, weight, waist girth and inside leg length. The girths and lengths are each a [Length](/docs/measurement/length/length.md) defined by [ISO 8559-1](/docs/specifications/iso/iso-8559-1.md), used for fitting clothing.
 
 ## Fields
+
+### Height
+
+- **Type:** [Length](/docs/measurement/length/length.md)
+- **Required:** no
+- **Description:** How tall the person is, standing, e.g. `1.75 m`.
+- **Validation:**
+    - Amount > 0 (review: non-standard rule)
+
+### Weight
+
+- **Type:** [Mass](/docs/measurement/mass/mass.md)
+- **Required:** no
+- **Description:** How much the person weighs, e.g. `70.5 kg`.
+- **Validation:**
+    - Amount > 0 (review: non-standard rule)
 
 ### Neck Girth
 
@@ -136,5 +152,6 @@ A person's body measurements for fitting clothing, such as waist girth and insid
 
 ### Implementation hints
 
-- All languages: each field's name matches the name of its entry in [iso-8559-1.json](/docs/specifications/iso/iso-8559-1.json), e.g. Waist Girth ↔ "Waist girth".
-- All languages: measurements may use different units, e.g. waist in inches and foot length in centimetres. Convert with Length's Convert operation before comparing.
+- All languages: each girth and length field's name matches the name of its entry in [iso-8559-1.json](/docs/specifications/iso/iso-8559-1.json), e.g. Waist Girth ↔ "Waist girth". Height and Weight aren't in [iso-8559-1.json](/docs/specifications/iso/iso-8559-1.json).
+- All languages: measurements may use different units, e.g. waist in inches and foot length in centimetres. Convert with Length's or Mass's Convert operation before comparing.
+- All languages: Height, Weight and the other measurements hold the most recent known values; they aren't a history.

@@ -32,6 +32,13 @@ Information about a person: the [Names](categorized-name.md) they go by, and the
 - **Description:** The person's sex, as recorded on documents and in records.
 - **Validation:** none
 
+### Ethnicity
+
+- **Type:** [Ethnicity](ethnicity.md)
+- **Required:** no
+- **Description:** The ethnic group the person identifies with, e.g. Mexican.
+- **Validation:** none
+
 ### Dates
 
 - **Type:** List [Categorized Date](/docs/measurement/time/categorized-date.md)
@@ -40,22 +47,6 @@ Information about a person: the [Names](categorized-name.md) they go by, and the
 - **Validation:**
     - if present, at least 1 element
     - each element unique (review: non-standard rule)
-
-### Height
-
-- **Type:** [Length](/docs/measurement/length/length.md)
-- **Required:** no
-- **Description:** How tall the person is, e.g. `1.75 m`.
-- **Validation:**
-    - Amount > 0 (review: non-standard rule)
-
-### Weight
-
-- **Type:** [Mass](/docs/measurement/mass/mass.md)
-- **Required:** no
-- **Description:** How much the person weighs, e.g. `70.5 kg`.
-- **Validation:**
-    - Amount > 0 (review: non-standard rule)
 
 ### Body Measurement
 

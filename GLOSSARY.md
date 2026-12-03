@@ -21,8 +21,12 @@ A unit that area is measured in, such as the square metre or the acre, as a conc
 _Avoid_: surface unit, unit of measure, UOM
 
 **Body Measurement**:
-A set of measurements of a person's body, such as waist girth and inside leg length, used to fit clothing.
+A set of measurements of a person's body, such as height, weight, waist girth and inside leg length.
 _Avoid_: body dimensions, sizes, clothing size, measurements
+
+**CDC Race and Ethnicity**:
+One ethnicity code from the CDC Race and Ethnicity code set, such as Hispanic or Latino or Mexican, with its name and the broader code it falls under.
+_Avoid_: CDCREC, race code, ethnicity code
 
 **Canonical Entity**:
 A concept made up of several named fields, such as a struct in Go or a class in Java. Each one is described in its own markdown document.
@@ -56,6 +60,10 @@ _Avoid_: day, calendar date, full-date
 A kind of Date, such as Birth, Death or Marriage.
 _Avoid_: date type, event type
 
+**Date Range**:
+A span of calendar days from a start date to an end date, both included, where either end may be open.
+_Avoid_: period, interval, time span, date span
+
 **Date Time**:
 An exact moment, given as a date and time of day with its offset from UTC.
 _Avoid_: timestamp, datetime, instant, moment
@@ -79,6 +87,14 @@ _Avoid_: amperage unit, unit of measure, UOM
 **Email Address**:
 An email address, such as name@example.com, with an optional display name and labels.
 _Avoid_: email, e-mail, mail address
+
+**Ethnicity**:
+An ethnic group a person identifies with, as a concept on its own, separate from any one coding standard. It has a name, a description, and the entries that coding standards such as OMB SPD 15, CDC Race and Ethnicity and the ONS 2021 ethnic groups give it.
+_Avoid_: race, ethnic origin, nationality, heritage
+
+**Geographic Coordinate**:
+A position on the Earth given as latitude and longitude, with an optional altitude and accuracy, such as a GPS reading.
+_Avoid_: GPS, GPS coordinate, location, lat/long, point
 
 **HL7 Administrative Gender**:
 One code from the HL7 FHIR AdministrativeGender value set: male, female, other or unknown.
@@ -160,6 +176,14 @@ _Avoid_: person name, full name, legal name, display name
 A kind of Name a person goes by, such as Legal, Nickname, Pen Name or Stage Name.
 _Avoid_: name type, alias type
 
+**OMB SPD 15**:
+One of the seven minimum race and ethnicity categories in the US Statistical Policy Directive No. 15, such as Hispanic or Latino, with its definition.
+_Avoid_: OMB category, race category, census race
+
+**ONS Ethnic Group 2021**:
+One of the 19 ethnic groups in the Census 2021 classification for England and Wales, such as White: Irish, with the high-level group it belongs to.
+_Avoid_: census ethnicity, UK ethnic group, ONS ethnicity
+
 **Partial Time**:
 A time of day with no date and no offset from UTC, such as an opening hour.
 _Avoid_: local time, wall time
@@ -172,6 +196,10 @@ _Avoid_: individual, human, contact, user
 A person's sex, as recorded on documents and in records, as a concept on its own, separate from any one coding standard. It has a name, a description, and the entries that coding standards such as HL7 Administrative Gender and ISO/IEC 5218 give it.
 _Avoid_: gender, sex at birth
 
+**Uniform Resource Identifier**:
+A string that names or locates a resource, such as a web page or a mailbox, starting with a scheme such as https or mailto.
+_Avoid_: URI, URL, link, web address, href
+
 **UCUM**:
 One unit of measure from the Unified Code for Units of Measure, such as `[lb_av]` for the avoirdupois pound, with its case-sensitive code, names and equivalent in SI units.
 _Avoid_: UCUM code, unit code
@@ -183,6 +211,10 @@ _Avoid_: full-time, clock time
 **UK Weights and Measures Act 1985**:
 One unit of measurement defined in Schedule 1 of the UK Weights and Measures Act 1985, such as the pound or the stone, with its definition as the Act writes it and its equivalent in SI units.
 _Avoid_: imperial unit, British unit, WMA unit
+
+**URL**:
+The address of a web resource, such as `https://example.com/page`, using the http or https scheme.
+_Avoid_: Uniform Resource Locator, link, URI, web address, href
 
 **Voltage**:
 The electric potential difference between two points, as an amount in a Voltage Unit such as volts or millivolts.

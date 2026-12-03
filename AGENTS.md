@@ -32,3 +32,8 @@ Use the existing documents as templates: `docs/label/label.md` for an entity, `d
 ## Formatting
 
 `.editorconfig`: 4-space indentation, LF line endings, and a final newline. Nested markdown list items are indented by 4 spaces.
+
+## Git
+
+- Commit messages are short and lowercase, listing what was added by folder, e.g. `add measurement/angle, measurement/area`.
+- Don't include any LLM or AI information in commit messages: no `Co-Authored-By` trailers, model names, or "generated with" lines.
